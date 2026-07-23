@@ -28,7 +28,10 @@ jobs:
         uses: actions/setup-go@v5
         with:
           go-version: ${{ matrix.go-version }}
-          cache: true
+          # This module has no dependencies (no go.sum), so there is nothing to
+          # cache — leaving caching on would only log a "cache not found" warning.
+          # Dependency caching is covered later, in the Actions production module.
+          cache: false
 
       - name: Build
         run: go build ./...
