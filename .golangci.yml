@@ -1,0 +1,16 @@
+# golangci-lint configuration for the BrevFeed Git & GitHub course demo.
+# A small, sensible linter set — enough to be meaningful in CI without being noisy.
+linters:
+  enable:
+    - errcheck      # unchecked errors
+    - govet         # go vet
+    - ineffassign   # assignments that are never used
+    - staticcheck   # the big bug-catching linter
+    - unused        # unused code
+    - gofmt         # formatting
+    - revive        # style / best practices
+    - predeclared   # shadowing builtins like max/min/len
+
+issues:
+  max-issues-per-linter: 0
+  max-same-issues: 0

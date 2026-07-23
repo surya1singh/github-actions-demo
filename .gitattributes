@@ -1,0 +1,8 @@
+# Normalize line endings to LF in the repository for all text files.
+# Without this, files committed on Windows can carry CRLF, and the Linux CI
+# runner's gofmt/golangci-lint check then fails on otherwise-correct code.
+* text=auto eol=lf
+*.go text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf

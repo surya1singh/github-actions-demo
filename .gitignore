@@ -1,0 +1,17 @@
+# Compiled binaries
+/github-actions-demo
+/github-actions-demo.exe
+*.exe
+
+# Test & coverage output
+coverage.out
+*.test
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
